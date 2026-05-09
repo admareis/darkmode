@@ -1,0 +1,40 @@
+/*.botao-dinamico{
+    background-color: bisque;
+}
+div{
+    width: 100px;
+    height: 100px;
+    background-color: blueviolet;
+}
+.ocultar-elemento{
+    display: none;
+}*/
+.modo-claro{
+    background-color: #f5f5f5;
+    color: #000;
+}
+.modo-escuro{
+    background-color: #000;
+    color: #fff;
+}
+button{
+    padding: 8px;
+    border-radius: 20px;
+    background-color: #000;
+    color: #fff;
+}
+button :hover{
+    cursor: pointer;
+}
+
+body{
+    display: flex;
+    height: 100dvh; /*mobile first, adicionar o d e h no final*/
+    width: 100dvw;  /*mobile first, adicionar o d e w no final*/
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    transition: 600ms;
+    
+}
